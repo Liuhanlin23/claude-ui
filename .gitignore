@@ -1,0 +1,7 @@
+node_modules
+dist
+gallery/dist
+gallery/gallery.html
+*.log
+.DS_Store
+*.tsbuildinfo

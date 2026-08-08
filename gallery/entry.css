@@ -1,0 +1,6 @@
+/* 打包入口 CSS：直接用库的真源 globals.css，只补源目录声明。
+   Tailwind v4 的自动源扫描以 vite root（本目录）为基准，扫不到 ../src，
+   不加 @source 就只会输出 token 变量、不生成任何工具类。 */
+@import "../src/styles/globals.css";
+@source "../src";
+@source ".";
