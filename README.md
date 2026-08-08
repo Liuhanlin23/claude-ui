@@ -1,5 +1,7 @@
 # Claude UI
 
+**English** · [简体中文](README.zh-CN.md)
+
 A warm-neutral React component library built on [Radix](https://www.radix-ui.com/) primitives
 and Tailwind v4, with a three-layer design token system.
 
