@@ -28,7 +28,7 @@ Switch, Textarea, Toast, Toaster, ToggleGroup, Tooltip.
 ## Install
 
 ```bash
-npm install claude-ui
+npm install @liuhanlin23/claude-ui
 ```
 
 React 18+ is a peer dependency. Tailwind v4 is optional — see below.
@@ -39,20 +39,20 @@ React 18+ is a peer dependency. Tailwind v4 is optional — see below.
 
 ```css
 /* your entry css */
-@import "claude-ui/src/styles/globals.css";
-@source "../node_modules/claude-ui/src";
+@import "@liuhanlin23/claude-ui/src/styles/globals.css";
+@source "../node_modules/@liuhanlin23/claude-ui/src";
 ```
 
 **Without Tailwind** (precompiled, ~77 kB; fonts are fetched from the package on demand):
 
 ```ts
-import "claude-ui/styles.css"
+import "@liuhanlin23/claude-ui/styles.css"
 ```
 
 Either way:
 
 ```tsx
-import { Button, Card, CardHeader, CardTitle, toast, Toaster } from "claude-ui"
+import { Button, Card, CardHeader, CardTitle, toast, Toaster } from "@liuhanlin23/claude-ui"
 
 export function App() {
   return (
