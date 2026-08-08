@@ -1,7 +1,7 @@
 {
   "name": "@liuhanlin23/claude-ui",
   "version": "0.1.0",
-  "description": "A warm-neutral React component library built on Radix primitives and Tailwind v4, with a three-layer design token system.",
+  "description": "A React component library reproducing the claude.ai design system, built on Radix primitives and Tailwind v4.",
   "license": "MIT",
   "homepage": "https://github.com/Liuhanlin23/claude-ui#readme",
   "repository": {

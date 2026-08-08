@@ -2,22 +2,17 @@
 
 [简体中文](README.md) · **English**
 
-A warm-neutral React component library built on [Radix](https://www.radix-ui.com/) primitives
-and Tailwind v4, with a three-layer design token system.
+A React component library reproducing the claude.ai design system, built on
+[Radix](https://www.radix-ui.com/) primitives and Tailwind v4.
 
 **[→ Live component gallery](https://claude.ai/code/artifact/b2fde18b-d23b-48ad-a313-381dade8bf6a)**
 
-## What makes it different
-
-Most component libraries ship cool greys and a system sans. This one doesn't:
-
-- **Warm neutrals, not grey.** The palette runs `#f4f4f1` → `#e2e1da` → `#a6a59b` — a yellow-green
-  bias throughout, closer to unbleached paper than to `#f4f4f4`.
-- **A serif for the interface.** Body text and headings are set in Lora; `--font-sans` exists only
-  as a fallback. Geist Mono handles code and data.
-- **Tokens all the way down.** `primitives → system → theme → utility classes → components`.
-  Components never touch raw colors — light and dark flip automatically, with no component
-  writing two sets of styles.
+The palette is warm-neutral (`#f4f4f1` → `#e2e1da` → `#a6a59b` — a yellow-green bias throughout,
+closer to unbleached paper). Body text and headings are set in Lora, code and data in Geist Mono;
+both are self-hosted and ship with the package. Styles flow through three token layers
+(`primitives → system → theme → utility classes → components`) — components use semantic utility
+classes only and never touch raw color values, so light and dark swap automatically with no
+component writing two sets of styles.
 
 24 components: Alert, AlertDialog, Avatar, Badge, Button, Card, Collapsible, ConfirmDialog,
 Dialog, DropdownMenu, Input, Label, Popover, ScrollArea, Select, Separator, Sidebar, Skeleton,

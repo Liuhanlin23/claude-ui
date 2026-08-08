@@ -2,20 +2,15 @@
 
 **简体中文** · [English](README.en.md)
 
-基于 [Radix](https://www.radix-ui.com/) 无样式基元与 Tailwind v4 的 React 组件库，暖中性色调，
-配三层设计 token 体系。
+复刻 claude.ai 设计系统的 React 组件库，基于 [Radix](https://www.radix-ui.com/) 无样式基元与
+Tailwind v4 构建。
 
 **[→ 在线组件浏览页](https://claude.ai/code/artifact/b2fde18b-d23b-48ad-a313-381dade8bf6a)**
 
-## 有什么不一样
-
-大多数组件库给的是冷灰 + 系统无衬线体。这套不是：
-
-- **暖中性，不是灰。** 色板从 `#f4f4f1` → `#e2e1da` → `#a6a59b`，通篇偏黄绿，
-  更接近未漂白的纸，而不是 `#f4f4f4` 那种冷灰。
-- **界面用衬线体。** 正文与标题走 Lora，`--font-sans` 只作兜底；代码与数据用 Geist Mono。
-- **一路 token 到底。** `primitives → system → theme → 工具类 → 组件`。
-  组件从不碰原始色值 —— 明暗自动翻转，没有任何组件需要写两套样式。
+色板是暖中性调（`#f4f4f1` → `#e2e1da` → `#a6a59b`，通篇偏黄绿，接近未漂白的纸）；正文与标题
+用 Lora 衬线体，代码与数据用 Geist Mono，两套字体均自托管、随包分发。样式走三层 token
+（`primitives → system → theme → 工具类 → 组件`），组件只用语义工具类、从不碰原始色值，
+明暗两套色值自动翻转，无需为深色模式另写样式。
 
 24 个组件：Alert、AlertDialog、Avatar、Badge、Button、Card、Collapsible、ConfirmDialog、
 Dialog、DropdownMenu、Input、Label、Popover、ScrollArea、Select、Separator、Sidebar、
